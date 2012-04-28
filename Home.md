@@ -1,6 +1,6 @@
 Welcome to the Harlan wiki!
 
 * [[Optimization and Analysis]]
-* [[Slab-based Memory Management]]
+* [[Region-based Memory Management]]
 * [[Mutability Rules]]
 * [[OpenCL weirdness, and how to get around it]]
