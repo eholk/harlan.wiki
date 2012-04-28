@@ -12,8 +12,25 @@ The front-end of the Harlan compiler is comprised of our parser, typechecker, an
 
 ## Middle
 
-TODO
+* `make-kernel-dimensions-explicit`
+* `optimize-fuse-kernels`
+* `lift-complex`
+* `remove-nested-kernels`
+* `optimize-lift-lets`
+* `returnify-kernels`
+* `make-vector-refs-explicit`
+* `annotate-free-vars`
+* `insert-let-regions`
+* `infer-regions`
+* `uglify-vectors`
+* `remove-let-regions`
+* `flatten-lets`
+* `hoist-kernels`
+* `generate-kernel-calls`
+* `compile-module`
+* `convert-types`
+
 
 ## Back End
 
-TODO
+Currently, `harlan-format-c` is the only pass in the back-end of the compiler, and it is responsible for turning s-expressions into a string of C++ with OpenCL.  
