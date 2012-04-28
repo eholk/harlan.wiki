@@ -1,5 +1,6 @@
 Welcome to the Harlan wiki!
 
+* [[Compiler Design]]
 * [[Optimization and Analysis]]
 * [[Region-based Memory Management]]
 * [[Mutability Rules]]
