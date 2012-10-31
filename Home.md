@@ -1,5 +1,6 @@
 Welcome to the Harlan wiki!
 
+* [[Runtime Configuration]]
 * [[Compiler Design]]
 * [[Optimization and Analysis]]
 * [[Region-based Memory Management]]
