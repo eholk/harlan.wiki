@@ -27,7 +27,7 @@ The compiler accepts several command line arguments, which we now describe.
 
 Harlan currently has a rather large startup time. To make this more manageable, there is now an interactive compiler, `harlani`. This launches a small REPL that can be used to compile programs multiple times without having the pay the startup cost each time. When `harlani` starts up, it will display a summary of the supported commands.
 
-## Running the Compile Code
+## Running the Compiled Code
 
 Harlan produces an executable that can be run just like any other program. However, these programs respond to several environment variables, which are documented in [[Runtime Configuration]]. The most important of these is `HARLAN_DEVICE`, which can be either `cpu` or `gpu`, and specifies which type of device to use for machines that have OpenCL available for both the CPU and GPU. Here are example commands that will run `hello` on the GPU and the CPU:
 
