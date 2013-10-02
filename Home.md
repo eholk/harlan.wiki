@@ -2,6 +2,9 @@ Welcome to the Harlan wiki!
 
 ## User Documentation
 
+* [[Getting Started]]
+* [[Running Harlan]]
+* [[The Harlan Library]]
 * [[Runtime Configuration]]
 
 ## Developer Documentation
