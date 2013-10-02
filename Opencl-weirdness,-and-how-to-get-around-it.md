@@ -2,6 +2,6 @@ We're regularly developing under 3 different OpenCL implementations: Apple's, In
 
 Apple's implementation seems to be the most forgiving, so our code usually works best there. So far, Intel's seems the most picky.
 
-h2. NVIDIA Header Caching
+## NVIDIA Header Caching
 
 NVIDIA caches header files and doesn't bother to see if they change. This means if we make substantive changes to gpu_common.h, our code will break in frustrating ways. You can get around it by setting the environment variable CUDA_CACHE_DISABLE=1, or by deleting the files in ~/.nv/ComputeCache.
