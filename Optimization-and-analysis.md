@@ -1,6 +1,6 @@
 Harlan is a moderately high level language for GPU computing. As such, it relies on some fairly aggressive compiler optimizations to get good performance. This page catalogues the optimizations we think we will need, why we think we need them, and a rough idea of how to implement them.
 
-h2. Loop Invariant Code Motion
+## Loop Invariant Code Motion
 
 This is a standard optimization that moves things out of loops that don't change. This will help Harlan out in examples like these:
 
@@ -37,8 +37,8 @@ This optimization pass would transform this into something like...
 
 Now we're only computing t_1 once, and the later GPU scheduling code will hopefully be smart enough to only insert one transfer instead of many.
 
-This pass should go right after <code>remove-nested-kernels</code>, because then we have all the loops, but <code>iota</code> hasn't been expanded yet. See "Issue #36":https://github.iu.edu/eholk/harlan/issues/issue/36 for more information.
+This pass should go right after <code>remove-nested-kernels</code>, because then we have all the loops, but <code>iota</code> hasn't been expanded yet.
 
-h2. GPU Liveness Analysis
+## GPU Liveness Analysis
 
 This is a variant of liveness analysis, but it tracks a CPU-live and GPU-live property for each variable assignment. We can use this information to place data transfers in intelligent places.
