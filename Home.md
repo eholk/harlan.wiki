@@ -1,9 +1,15 @@
 Welcome to the Harlan wiki!
 
+## User Documentation
+
 * [[Runtime Configuration]]
+
+## Developer Documentation
+Below are a several pages with notes about various aspects of Harlan's implementation. Many of them are out of date by now.
+
 * [[Compiler Design]]
 * [[Optimization and Analysis]]
 * [[Region-based Memory Management]]
 * [[Mutability Rules]]
-* [[OpenCL weirdness, and how to get around it]]
 * [[Revamping the Compiler]]
+* [[OpenCL weirdness, and how to get around it]]
