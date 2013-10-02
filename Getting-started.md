@@ -1,0 +1,1 @@
+The best reference for getting started is the [Harlan Readme file](https://github.com/eholk/harlan/blob/master/README.md).
