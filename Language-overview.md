@@ -69,7 +69,7 @@ Kernels can work on multiple vectors at the same time. For example, here's how t
 
 Here `x` is bound to an element in `xs` and `y` is bound to the corresponding element in `ys`. The program displays `[ 6 6 6 6 6 ]`, since each pair (5 and 1, 4 and 2, etc.) adds up to 6.
 
-Harlan will do its best to run the kernel on the GPU. The block size and other parameters to the kernel are automatically determined by Harlan.
+Harlan will do its best to run the kernel on the GPU. The block size and other parameters to the kernel are automatically determined by Harlan. Harlan also automatically manages copying data back and forth between the CPU and GPU memory.
 
 ## Reduction
 
