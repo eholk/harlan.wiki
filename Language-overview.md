@@ -13,6 +13,12 @@ Every Harlan program consists of a module and some number of definitions. Below 
 
 This module contains a single definition, `main`, which is a function taking no arguments. This is the program's entry point, like the `main` function in a C program. The function must return an integer, which is why it ends with `0`. Returning `0` indicates success, just like in C.
 
+## Scalars and Scalar Operations
+
+Harlan includes several scalar data types, including `float`, `int`, `u64`, `char`, and `bool`. Numeric types, like `float`, `int`, and `u64`, support the usual set of binary operators, such as `(= 1.0 1.0)` to test for equality and `(* a b)` for multiplication.
+
+Conversions between types must be explicit, using functions such as `(int->float i)`.
+
 ## Vectors
 
 One important data structure in Harlan is the vector. This is similar to a vector in Scheme or an array in C and other languages. Here's a simple example of how to create and display a vector.
