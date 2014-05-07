@@ -12,5 +12,5 @@ Harlan runs on IU's new supercomputer, Big Red II, but there are some hoops to j
 3. Launch an interactive job on a GPU node: `qsub -I -l nodes=1 -q gpu` This will kick you back up to your home directory, so you'll need to change back to the Harlan directory.
 4. Load the latest git: `module load git` (yes...again). For some reason the default version is 1.6 something, which doesn't handle HTTPs on GitHub.
 5. Run `make`
-6. To actually run anything that uses the GPU, you'll need to prefix the command with `aprun`. For example, to build and run the test suite, do `aprun make check`.
+6. To actually run anything that uses the GPU, you'll need to prefix the command with `aprun`. For example, to build and run the test suite, do `aprun make check` and then `aprun test.bin/ioat.kfc.bin` (or any other xxx.kfc.bin in test.bin)
 
