@@ -10,6 +10,7 @@ Welcome to the Harlan wiki!
 ## Developer Documentation
 Below are a several pages with notes about various aspects of Harlan's implementation. Many of them are out of date by now.
 
+* [[Language Design]]
 * [[Compiler Design]]
 * [[Optimization and Analysis]]
 * [[Region-based Memory Management]]
