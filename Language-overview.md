@@ -56,7 +56,7 @@ Kernels are Harlan's primary way of expressing parallelism. Kernels take some nu
   (define (main)
     (let ((xs (iota 5)))
       (println (kernel ((x xs))
-                 (+ x 1)))))
+                 (+ x 1))))))
 ```
 
 Here we've used `let` to bind the variable `xs` to the result of `(iota 5)`. Then, the `kernel` expression binds the variable `x` to each value in `xs` and runs the body, `(+ x 1)`. The final result is a new vector containing all the intermediate results. This program should print out `[ 1 2 3 4 5 ]`.
