@@ -48,6 +48,16 @@ Opens a file for reading.
 *Return Value:* A pointer to a file object that can be used for
  further IO functions.
 
+***
+`file-read-float :: (ptr file) -> float`
+
+Reads and parses a floating point number from a file.
+
+*Arguments:*
+ * `file :: (ptr file)` - The file to read from.
+
+*Return Value:* A floating point number that was read from the file.
+
 ## Graphics
 
 ## Foreign Function Interface
