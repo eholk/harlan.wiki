@@ -32,7 +32,7 @@ One important data structure in Harlan is the vector. This is similar to a vecto
 
 If you run this program, you should see the output `[ 1 2 3 ]`.
 
-Creating vectors by hand can be tedious, so one way to create a large vector is to use the `iota` form. The name comes from `iota` in APL. This form takes an integer as an argument and returns a vector containing the number 0 through the argument to `iota`. Here's an example:
+Creating vectors by hand can be tedious, so one way to create a large vector is to use the `iota` form. The name comes from `iota` in APL. This form takes an integer as an argument and returns a vector containing the number 0 up to (but not including) the argument to `iota`. Here's an example:
 
 ```
 (module
